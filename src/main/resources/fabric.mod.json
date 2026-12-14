@@ -1,0 +1,19 @@
+
+{
+  "schemaVersion": 1,
+  "id": "autocraft1165",
+  "version": "1.0.0",
+  "name": "AutoCraft 1.16.5",
+  "description": "Client-side crafting automation",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.autocraft.AutoCraftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.16.5",
+    "fabric-api": "*"
+  }
+}
